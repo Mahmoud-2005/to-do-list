@@ -1,9 +1,10 @@
-  <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>To Do List</title>
+    <title>قائمة المهام</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         * {
             box-sizing: border-box;
@@ -22,7 +23,7 @@
         }
         
         .container {
-            background-color: rgba(255, 255, 255, 0.9);
+            background-color: rgba(255, 255, 255, 0.95);
             width: 100%;
             max-width: 500px;
             border-radius: 15px;
@@ -213,24 +214,24 @@
 <body>
     <div class="container">
         <div class="header">
-            <h1>To Do List </h1>
-            <p>Organize your day and boost your productivity.</p>
+            <h1>قائمة المهام</h1>
+            <p>نظم يومك وزد إنتاجيتك</p>
         </div>
         
         <div class="task-form">
-            <input type="text" class="task-input" placeholder="Add a new task..." id="taskInput">
-            <button class="add-btn" id="addTaskBtn">add</button>
+            <input type="text" class="task-input" placeholder="أضف مهمة جديدة..." id="taskInput">
+            <button class="add-btn" id="addTaskBtn">إضافة</button>
         </div>
         
         <div class="filter-buttons">
-            <button class="filter-btn active" data-filter="all">all</button>
-            <button class="filter-btn" data-filter="active">The active</button>
-            <button class="filter-btn" data-filter="completed">Complete</button>
+            <button class="filter-btn active" data-filter="all">الكل</button>
+            <button class="filter-btn" data-filter="active">النشطة</button>
+            <button class="filter-btn" data-filter="completed">المكتملة</button>
         </div>
         
         <div class="task-list" id="taskList">
             <div class="empty-state" id="emptyState">
-                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxsaW5lIHgxPSI5IiB5MT0iNiIgeDI9IjE1IiB5Mj0iNiI+PC9saW5lPjxsaW5lIHgxPSIxMiIgeTE9IjYiIHgyPSIxMiIgeTI9IjIxIj48L2xpbmU+PHBhdGggZD0iTTE5IDNsLTMgM0g4TDUgM0EzIDMgMCAwIDAgMiA2djExYTMgMyAwIDAgMCAzIDNoMTRhMyAzIDAgMCAwIDMtM1Y2YTMgMyAwIDAgMC0zLTN6Ij48L3BhdGg+PC9zdmc+" alt="Empty">
+                <i class="fas fa-clipboard-list" style="font-size: 60px; margin-bottom: 15px;"></i>
                 <h3>لا توجد مهام حتى الآن</h3>
                 <p>ابدأ بإضافة مهمة جديدة أعلاه</p>
             </div>
